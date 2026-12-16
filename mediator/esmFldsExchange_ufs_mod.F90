@@ -43,7 +43,7 @@ contains
     use med_internalstate_mod , only : mapfcopy, mapnstod, mapnstod_consd, mapnstod_consf
     use med_internalstate_mod , only : mapconsf_aofrac, mapbilnr_nstod, mapconsf_uv3d
     use med_internalstate_mod , only : logunit, maintask, coupling_mode, mapnames 
-    use med_internalstate_mod , only : samegrid_atmlnd, mapuv_confs_2nd
+    use med_internalstate_mod , only : samegrid_atmlnd, mapuv_consf_2nd
     use esmFlds               , only : med_fldList_type
     use esmFlds               , only : addfld_to => med_fldList_addfld_to
     use esmFlds               , only : addmrg_to => med_fldList_addmrg_to
